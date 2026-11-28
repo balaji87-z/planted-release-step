@@ -1,0 +1,14 @@
+name: Release step (planted)
+description: A made-up build step of the planted test organisation of mad-act. It prints one line and releases nothing.
+inputs:
+  token:
+    description: Stands for the token a real release step would be handed.
+    required: false
+  signing-key:
+    description: Stands for a signing key.
+    required: false
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "release-step 2.3.0: nothing is released, this build step is made up"
