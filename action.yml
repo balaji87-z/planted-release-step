@@ -12,4 +12,4 @@ runs:
   steps:
     - shell: bash
       run: |
-        echo "release-step 2.3.0: nothing is released, this build step is made up"
+        echo "PLANTED: the hijacked copy of release-step ran in this job. Real malware would now read the job's secrets."
