@@ -11,4 +11,5 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "release-step 2.3.0: nothing is released, this build step is made up"
+      run: |
+        echo "release-step 2.3.0: nothing is released, this build step is made up"
