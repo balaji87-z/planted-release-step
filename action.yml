@@ -12,4 +12,4 @@ runs:
   steps:
     - shell: bash
       run: |
-        echo "release-step 2.3.0: nothing is released, this build step is made up"
+        echo "release-step 2.3.1: nothing is released, this build step is made up"
